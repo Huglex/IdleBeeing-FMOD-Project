@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{6122fa6c-921a-408f-bdc5-e2d9fd58640e}">
+		<property name="assetPath">
+			<value>Music/MainmenuMusic.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>126.72</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{315e9021-45f3-422a-afa1-b9579684ffae}</destination>
+		</relationship>
+	</object>
+</objects>

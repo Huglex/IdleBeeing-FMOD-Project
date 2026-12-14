@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{d6d9d159-dbeb-418b-ad98-057d74452c28}">
+		<property name="assetPath">
+			<value>SFX/BoxPlace/BoxBuild4.ogg</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.3702721088435374</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{315e9021-45f3-422a-afa1-b9579684ffae}</destination>
+		</relationship>
+	</object>
+</objects>

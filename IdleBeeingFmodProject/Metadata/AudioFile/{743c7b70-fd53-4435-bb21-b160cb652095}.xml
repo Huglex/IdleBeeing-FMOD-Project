@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{743c7b70-fd53-4435-bb21-b160cb652095}">
+		<property name="assetPath">
+			<value>SFX/UpgradeSFX/CornSyrupUpgrade_Var1.ogg</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.5</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{315e9021-45f3-422a-afa1-b9579684ffae}</destination>
+		</relationship>
+	</object>
+</objects>

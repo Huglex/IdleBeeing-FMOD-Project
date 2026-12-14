@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodableAsset" id="{30e1cc6c-7c60-43e1-8413-cfade38e5b86}">
+		<property name="assetPath">
+			<value>Music/ProceduralMusic/Xylo/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{315e9021-45f3-422a-afa1-b9579684ffae}</destination>
+		</relationship>
+	</object>
+</objects>
